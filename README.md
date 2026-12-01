@@ -28,7 +28,7 @@
 
 - `<论文>_全文精读.md` 保留原章节译文、就地解释、章内算法框和原图。篇末列同一实例的完整交易算法推演，并集中整理参考文献、原编号和 CCF 索引。两份正文用作者、方案名或有核实的原始出处定位。
 - `<论文>_前因后果.md` 沿同一场景讲需求、旧办法的断点、设计贡献和条件，另设「完整交易交互」逐阶段演算。读者从本文件链接到《全文精读》查篇末书目。详见[配套稿提示词](skills/payment-channel-paper-reader/references/causal-narrative.md)。
-- 交付两份成稿后，提醒读者审核成稿、候选代表原图和交互图。确认后按论文整理到本机 `library/`，通过 `library/已读论文.md` 打开原文入口、两份稿和各阶段图。复读修改也先审核。已配置私有仓库时，同步获准版本，其他设备可用有权限的账号查看。 [归档规范](skills/payment-channel-paper-reader/references/reading-library.md) · [已读论文汇总仓库](https://github.com/youwang2004/payment-channel-paper-library)
+- 交付两份成稿后，提醒读者在聊天中审核成稿及代表性的系统模型图与交互图。确认后按论文精简归档到本机 `library/papers/<论文>/` 并同步至独立私有仓库，单篇私有归档默认只收录 `index.md`、两份精读文档、原文 PDF、系统模型图（`original-figures/`）与交互图（`interaction/`），不塞入整包工作区 `images/`、论文式表格图或多余杂图；通过 `library/已读论文.md` 统一索引。复读修改也先审核。 [归档规范](skills/payment-channel-paper-reader/references/reading-library.md) · [已读论文汇总仓库](https://github.com/youwang2004/payment-channel-paper-library)
 
 ## 讲解深度持续保留，呈现随论文调整
 
