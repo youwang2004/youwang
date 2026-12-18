@@ -2,7 +2,7 @@
 name: payment-channel-paper-reader
 description: 用中文精读区块链双方或多方支付通道、状态通道、枢纽和支付通道网络论文。适用于逐节译读、研究动机与相关工作比较、算法推导、协议交互图、交易实例和跨论文思考，也用于维护精读规则与已读论文索引。
 metadata:
-  version: "5.17.0"
+  version: "5.18.0"
 ---
 
 # 支付通道论文精读
@@ -15,7 +15,7 @@ metadata:
 |---|---|---|
 | 译读、背景、实验、篇末文字推演 | [reading-and-narrative.md](references/reading-and-narrative.md) | 逐节译读规范、引言／《前因后果》写法、部署证据、实验与安全深度、篇末 5 项推演规范、🟥/🟦 标记 |
 | 公式、算法框、演算、签名与共识 | [algorithms-and-math.md](references/algorithms-and-math.md) | 章前入口、多步算法拆框、逐行代入推导、四类算符与群记法、手写下标规则、共识／签名／Hub 专项 |
-| 原图、表格图与分阶段交互图 | [diagrams-and-tables.md](references/diagrams-and-tables.md) | 原图裁剪标注、论文式表格图、纯原参数三联配套、Accio/BlindHub 分阶段交互图、画布字号与折行验收 |
+| 原图、表格图与分阶段交互图 | [diagrams-and-tables.md](references/diagrams-and-tables.md) | 原图裁剪标注、论文式表格图、纯原参数三联配套、Accio/BlindHub 分阶段交互图、画布字号与折行验收、彩色模型／对比图顶刊视觉规范 |
 | 书目、跨论文思考与私有归档 | [library-and-refs.md](references/library-and-refs.md) | 参考文献双序与 CCF 索引、跨论文比较、交付审核与五类文件私有归档 |
 | 技能更新与跨设备同步 | [maintenance-and-sync.md](references/maintenance-and-sync.md) | 统一公开源、版本与非强制合并同步、多设备安装、保留本机 `library/` |
 
